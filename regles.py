@@ -189,5 +189,7 @@ def vague(numero):
 
 
 creer_defense("sentinelle", nom="Cyber Sentinelle", prix=80, degats=12, portee=160, cadence=2, couleur="blanc", forme="tourelle")
+creer_amelioration("sentinelle", "A", nom="Tir rapide", prix=50, cadence=1)
+creer_amelioration("sentinelle", "B", nom="Detection longue", prix=45, portee=60)
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
