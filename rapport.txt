@@ -1,1 +1,2 @@
 vague_rancongiciel=10
+tirs_spam=3
