@@ -1,0 +1,3 @@
+﻿ap08 : ce que j'ai fait : J'ai modifie les regles du jeu et cree une nouvelle defense avec des ameliorations.
+ap08 : ce que j'ai appris : J'ai appris a utiliser Git, Python, les variables, les fonctions et les conditions.
+ap08 : ce qui m'a bloque : J'ai rencontre des difficultes avec GitHub, SSH et pygame.
