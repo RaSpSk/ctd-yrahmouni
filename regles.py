@@ -109,6 +109,8 @@ def quand_paquet_touche(defense, paquet, degats):
         degats = degats * 2
     elif defense == "firewall" and paquet == "virus":
         degats = degats / 2
+    elif defense == "firewall" and paquet == "chiffre":
+        degats = 0
     return degats
 
 
@@ -157,6 +159,8 @@ def vague(numero):
         pause(2)
         for i in range(numero - 3):
             envoyer("virus")
+    if numero >= 6:
+        envoyer("chiffre")
     if numero == nombre_vagues:
         pause(3)
         afficher("Alerte : rançongiciel détecté !")
@@ -197,4 +201,7 @@ creer_defense("sentinelle", nom="Cyber Sentinelle", prix=80, degats=12, portee=1
 creer_amelioration("sentinelle", "A", nom="Tir rapide", prix=50, cadence=1)
 creer_amelioration("sentinelle", "B", nom="Detection longue", prix=45, portee=60)
 
+creer_paquet("chiffre", nom="Paquet chiffré",
+             vie=80, vitesse=90, attaque=4, recompense=12,
+             couleur="rose", forme="cadenas")
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
